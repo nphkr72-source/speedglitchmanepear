@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "speedglitch",
+  "version": "${version}",
+  "name": "Speed Glitch",
+  "description": "/speedglitch <player>: that player slowly builds up walking speed the longer they keep walking, and loses it after standing still for 5 seconds.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.speedglitch.SpeedGlitchMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

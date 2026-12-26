@@ -37,9 +37,9 @@ public final class SpeedGlitch {
     private static final Identifier MODIFIER_ID = Identifier.fromNamespaceAndPath("speedglitch", "momentum");
 
     // ---- tweak these ----
-    private static final int FULL_SPEED_TICKS = 90 * 20;  // walking time to reach full speed (20 ticks = 1 second)
+    private static final int FULL_SPEED_TICKS = 30 * 20;  // walking time to reach full speed (20 ticks = 1 second)
     private static final double MAX_BONUS = 1.0;          // +100% = double walking speed at full momentum
-    private static final int STOP_TICKS = 5 * 20;         // standing still this long loses all momentum
+    private static final int STOP_TICKS = 15 * 20;         // standing still this long loses all momentum
     // ---------------------
 
     private static final double MOVE_THRESHOLD = 0.03;     // blocks per tick that count as walking
